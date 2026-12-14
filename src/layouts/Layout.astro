@@ -48,6 +48,15 @@ const socialImageURL = new URL(image, Astro.site);
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-8MXL74M46T');
+      // Count clicks on any Meetup link as a GA4 event (marked as a key event in GA)
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href*="meetup.com"]');
+        if (!a) return;
+        gtag('event', 'meetup_click', {
+          link_url: a.href,
+          link_text: (a.textContent || '').trim().slice(0, 100)
+        });
+      });
     </script>
 
     <!-- Fonts -->
