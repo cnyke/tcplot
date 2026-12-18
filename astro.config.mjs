@@ -7,6 +7,7 @@ export default defineConfig({
   redirects: {
     '/blind-data': '/one-dataset',
     '/perception-lab': '/opposing-data-stories',
+    '/tcplot': '/climate',
   },
   integrations: [tailwind()],
 });
