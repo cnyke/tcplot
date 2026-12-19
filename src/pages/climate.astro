@@ -83,6 +83,105 @@ import Layout from "../layouts/Layout.astro";
                 Information).
             </p>
 
+            <div class="mt-10 mb-10">
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">
+                    More datasets to explore
+                </h3>
+                <p class="text-gray-600 leading-relaxed mb-6">
+                    Want to try something else? Pick one of these and see
+                    what it says.
+                </p>
+
+                <h4 class="text-sm font-semibold uppercase tracking-wide text-gray-500 mb-3">
+                    Minnesota
+                </h4>
+                <ul class="space-y-3 mb-8 text-gray-700 leading-relaxed">
+                    <li>
+                        <a href="https://www.dnr.state.mn.us/ice_out/index.html" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">Lake ice-out dates</a>
+                        (MN DNR): the date the ice went out on hundreds of
+                        Minnesota lakes each spring, with Lake Minnetonka going
+                        back to 1855.
+                    </li>
+                    <li>
+                        <a href="https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND:USW00014922/detail" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">MSP daily weather</a>
+                        (NOAA GHCN-Daily): daily highs, lows, rain, and snow at
+                        the airport, for counting 90°F days, first frosts, or
+                        snow-cover days.
+                    </li>
+                    <li>
+                        <a href="https://waterdata.usgs.gov/monitoring-location/USGS-05331000/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">Mississippi River at St. Paul</a>
+                        (USGS gage 05331000): daily river flow going back more
+                        than a century, floods and droughts included.
+                    </li>
+                    <li>
+                        <a href="https://www.pca.state.mn.us/air-water-land-climate/air-quality-alerts" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">Air quality alerts</a>
+                        (MPCA) and
+                        <a href="https://www.epa.gov/outdoor-air-quality-data" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">daily PM2.5</a>
+                        (EPA): wildfire smoke days, which spiked in 2023.
+                    </li>
+                    <li>
+                        <a href="https://data.web.health.state.mn.us/heat" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">Heat-related illness</a>
+                        (Minnesota Department of Health): emergency visits and
+                        hospitalizations for heat, where climate meets health.
+                    </li>
+                </ul>
+
+                <h4 class="text-sm font-semibold uppercase tracking-wide text-gray-500 mb-3">
+                    Global
+                </h4>
+                <ul class="space-y-3 mb-8 text-gray-700 leading-relaxed">
+                    <li>
+                        <a href="https://gml.noaa.gov/ccgg/trends/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">The Keeling Curve</a>
+                        (NOAA): monthly carbon dioxide measured at Mauna Loa
+                        since 1958, a famous chart worth redesigning.
+                    </li>
+                    <li>
+                        <a href="https://data.giss.nasa.gov/gistemp/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">Global temperature</a>
+                        (NASA GISTEMP): the world's average temperature anomaly
+                        since 1880, to set beside our local stripes.
+                    </li>
+                    <li>
+                        <a href="https://nsidc.org/data/seaice_index" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">Arctic sea ice</a>
+                        (NSIDC Sea Ice Index): daily sea ice extent since 1979,
+                        usually drawn as one line per year.
+                    </li>
+                    <li>
+                        <a href="https://climatereanalyzer.org/clim/t2_daily/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">Daily global temperature</a>
+                        (Climate Reanalyzer): every day of every year since
+                        1940, showing how far 2023 and 2024 broke from the pack.
+                    </li>
+                    <li>
+                        <a href="https://github.com/owid/co2-data" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">CO₂ emissions by country</a>
+                        (Our World in Data): one tidy CSV with total, per
+                        person, cumulative, and consumption-based emissions.
+                    </li>
+                    <li>
+                        <a href="https://www.emdat.be/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">Disasters</a>
+                        (EM-DAT): floods, storms, droughts, and heat waves
+                        worldwide since 1900 (free account required). NOAA's
+                        <a href="https://www.ncei.noaa.gov/access/billions/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">billion-dollar disasters</a>
+                        list stopped updating in 2025.
+                    </li>
+                </ul>
+
+                <h4 class="text-sm font-semibold uppercase tracking-wide text-gray-500 mb-3">
+                    Very long records
+                </h4>
+                <ul class="space-y-3 text-gray-700 leading-relaxed">
+                    <li>
+                        <a href="https://ourworldindata.org/grapher/date-of-the-peak-cherry-tree-blossom-in-kyoto" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">Kyoto cherry blossoms</a>
+                        (Our World in Data): the day of peak bloom, recorded
+                        for more than 1,200 years.
+                    </li>
+                    <li>
+                        <a href="https://nsidc.org/data/g01377" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">Lake and river ice</a>
+                        (NSIDC): freeze and thaw dates for lakes around the
+                        world, including Japan's Lake Suwa, recorded since
+                        1443; try it next to Lake Minnetonka.
+                    </li>
+                </ul>
+            </div>
+
             <p class="text-lg text-gray-600 leading-relaxed mb-6">
                 RSVP on <a
                     href="https://www.meetup.com/tcplot/"
